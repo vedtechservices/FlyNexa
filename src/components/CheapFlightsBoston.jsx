@@ -39,9 +39,9 @@ const faqs = [
             "Last-minute options may be available depending on current airline schedules, remaining seats, travel dates, and demand. Fares and availability can change quickly.",
     },
     {
-        question: "Why search for Boston flights with FlightDealsNow?",
+        question: "Why search for Boston flights with FlyNexa?",
         answer:
-            "FlightDealsNow provides a convenient way to explore available flight options and compare itineraries based on your travel dates, preferences, and budget.",
+            "FlyNexa provides a convenient way to explore available flight options and compare itineraries based on your travel dates, preferences, and budget.",
     },
 ]
 
@@ -49,8 +49,8 @@ function SectionTitle({ eyebrow, children }) {
     return (
         <div className="mb-7">
             <SEO
-                title="Cheap Flights to Boston | Flight Deals | FlightDealsNow"
-                description="Find cheap flights to Boston and explore available airfare options. Compare flight deals and request a quote with FlightDealsNow."
+                title="Cheap Flights to Boston | Flight Deals | FlyNexa"
+                description="Find cheap flights to Boston and explore available airfare options. Compare flight deals and request a quote with FlyNexa."
                 path="/cheap-flights-boston"
             />
             {eyebrow && (
@@ -122,7 +122,7 @@ export default function CheapFlightsBoston() {
                             </a>
 
                             <a
-                                href="tel:+1-888-348-7083"
+                                href="tel:+1-111-111-1111"
                                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-7 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/10"
                             >
                                 ☎ Talk to an Expert
@@ -166,7 +166,7 @@ export default function CheapFlightsBoston() {
                                 </p>
 
                                 <p>
-                                    FlightDealsNow helps you explore available
+                                    FlyNexa helps you explore available
                                     flights to Boston and compare options based
                                     on your travel dates, schedule, and budget.
                                 </p>

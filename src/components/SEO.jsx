@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet-async";
 
-const SITE_URL = "https://flightdealsnow.com";
-const SITE_NAME = "FlightDealsNow";
+const SITE_URL = "https://FlyNexa.com";
+const SITE_NAME = "FlyNexa";
 
 export default function SEO({
   title,

@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
       <section className="bg-gradient-to-r from-[#062b5c] to-[#1687d9]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
           <p className="text-sm font-semibold text-white/70 mb-2">
-            FlightDealsNow
+            FlyNexa
           </p>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
@@ -36,8 +36,8 @@ const PrivacyPolicy = () => {
           <div className="space-y-5 text-gray-600 text-sm sm:text-base leading-7">
 
             <p>
-              At FlightDealsNow, your privacy matters to us. This Privacy Policy
-              explains how Flightdealsnow.com (“Flightdealsnow.com,” “FlightDealsNow,”
+              At FlyNexa, your privacy matters to us. This Privacy Policy
+              explains how FlyNexa.com (“FlyNexa.com,” “FlyNexa,”
               “we,” “us,” or “our”) collects, uses, shares, and protects
               information when you visit or use our website, contact us,
               request travel information, or use our flight search and
@@ -45,7 +45,7 @@ const PrivacyPolicy = () => {
             </p>
 
             <p>
-              By accessing or using FlightDealsNow, you acknowledge that you have
+              By accessing or using FlyNexa, you acknowledge that you have
               read and understood this Privacy Policy. If you do not agree with
               the practices described here, please discontinue use of our
               website.
@@ -58,7 +58,7 @@ const PrivacyPolicy = () => {
 
             <p>
               We may collect information that you voluntarily provide when you
-              interact with FlightDealsNow. Depending on how you use our website
+              interact with FlyNexa. Depending on how you use our website
               or communicate with us, this may include:
             </p>
 
@@ -95,7 +95,7 @@ const PrivacyPolicy = () => {
           <PolicySection title="2. How We Use Your Information">
 
             <p>
-              Flightdealsnow.com may use the information we collect for legitimate
+              FlyNexa.com may use the information we collect for legitimate
               business and service-related purposes, including:
             </p>
 
@@ -129,7 +129,7 @@ const PrivacyPolicy = () => {
 
             <p>
               We do not sell your personal information simply because you visit
-              or use FlightDealsNow.
+              or use FlyNexa.
             </p>
 
             <p>
@@ -162,7 +162,7 @@ const PrivacyPolicy = () => {
             </PolicySubsection>
 
             <PolicySubsection title="Business transactions:">
-              If Flightdealsnow.com is involved in a merger, acquisition,
+              If FlyNexa.com is involved in a merger, acquisition,
               restructuring, financing, sale of assets, or similar business
               transaction, personal information may be transferred as part of
               that transaction, subject to applicable legal requirements.
@@ -174,7 +174,7 @@ const PrivacyPolicy = () => {
           <PolicySection title="4. Cookies & Similar Technologies">
 
             <p>
-              FlightDealsNow may use cookies, pixels, tags, analytics tools, and
+              FlyNexa may use cookies, pixels, tags, analytics tools, and
               similar technologies to help the website function properly and
               understand how visitors use our website.
             </p>
@@ -209,7 +209,7 @@ const PrivacyPolicy = () => {
             </p>
 
             <p>
-              Flightdealsnow.com does not control the privacy practices of
+              FlyNexa.com does not control the privacy practices of
               independent third-party websites. We encourage you to review the
               privacy policy of any external website before providing personal
               information.
@@ -288,7 +288,7 @@ const PrivacyPolicy = () => {
           <PolicySection title="9. Children's Privacy">
 
             <p>
-              FlightDealsNow is not intended to knowingly collect personal
+              FlyNexa is not intended to knowingly collect personal
               information directly from children under the age of 13. We
               encourage parents and guardians to supervise children's use of
               online services.
@@ -307,7 +307,7 @@ const PrivacyPolicy = () => {
           <PolicySection title="10. International Users">
 
             <p>
-              FlightDealsNow primarily serves customers in the United States.
+              FlyNexa primarily serves customers in the United States.
               However, visitors may access our website from other countries. If
               you access our website from outside the United States, you
               understand that information you provide may be processed or
@@ -346,7 +346,7 @@ const PrivacyPolicy = () => {
             <p>
               If you have questions, concerns, or requests regarding this
               Privacy Policy or how your information is handled, please contact
-              Flightdealsnow.com:
+              FlyNexa.com:
             </p>
 
             <div className="mt-5 rounded-xl bg-[#f5f9fd] border border-gray-200 p-5 space-y-3 text-sm">
@@ -359,10 +359,10 @@ const PrivacyPolicy = () => {
               <p>
                 <strong className="text-[#123b7a]">Email:</strong>{" "}
                 <a
-                  href="mailto:support@flightdealsnow.com"
+                  href="mailto:support@FlyNexa.com"
                   className="text-[#1687d9] hover:underline"
                 >
-                  support@flightdealsnow.com
+                  support@FlyNexa.com
                 </a>
               </p>
 
@@ -381,7 +381,7 @@ const PrivacyPolicy = () => {
             <p className="text-sm sm:text-base leading-7">
               We value your trust and are committed to handling your
               information responsibly while providing a convenient and reliable
-              experience through FlightDealsNow.
+              experience through FlyNexa.
             </p>
 
           </div>

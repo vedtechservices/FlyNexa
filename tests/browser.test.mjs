@@ -16,7 +16,7 @@ const executable = process.env.CHROME_PATH || [
 test("call telephone link, destination search, and airline routes in desktop and mobile browsers", { timeout: 120000 }, async () => {
   assert.ok(executable, "Set CHROME_PATH to an installed Chromium browser");
   const server = await preview({ preview: { host: "127.0.0.1", port: 0, open: false } });
-  const profile = mkdtempSync(join(tmpdir(), "flightdealsnow-browser-"));
+  const profile = mkdtempSync(join(tmpdir(), "FlyNexa-browser-"));
   const browser = spawn(executable, ["--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu", "--no-first-run", "--no-default-browser-check", "--remote-debugging-pipe", `--user-data-dir=${profile}`, "about:blank"], { windowsHide: true, stdio: ["ignore", "ignore", "pipe", "pipe", "pipe"] });
   let closeBrowser;
   try {
@@ -104,7 +104,7 @@ test("call telephone link, destination search, and airline routes in desktop and
         await navigate(path);
         if (await evaluate("document.body.innerText.includes('We use cookies')")) {
           await click('.fixed.inset-x-0.bottom-0 button:last-child');
-          assert.equal(await evaluate("localStorage.getItem('flightdealsnow_cookie_consent')"), 'accepted');
+          assert.equal(await evaluate("localStorage.getItem('FlyNexa_cookie_consent')"), 'accepted');
         }
         await reload();
         await waitFor("!!document.querySelector('#flight-search') && !document.body.innerText.includes('We use cookies')");
@@ -141,13 +141,13 @@ test("call telephone link, destination search, and airline routes in desktop and
       await navigate('/airlines/abcd');
       const phoneSelector = 'a[aria-label^="Call an Expert"]';
       assert.equal(await evaluate(`document.querySelectorAll('${phoneSelector}').length`), 1);
-      assert.equal(await evaluate(`document.querySelector('${phoneSelector}').getAttribute('href')`), 'tel:+1-888-348-7083');
+      assert.equal(await evaluate(`document.querySelector('${phoneSelector}').getAttribute('href')`), 'tel:+1-111-111-1111');
       // Intercept the native telephone action so the test does not launch a dialer.
       await evaluate(`document.querySelector('${phoneSelector}').addEventListener('click', event => { event.preventDefault(); window.testPhoneLink = event.currentTarget.getAttribute('href'); })`);
       await click(phoneSelector);
-      assert.equal(await evaluate('window.testPhoneLink'), 'tel:+1-888-348-7083');
+      assert.equal(await evaluate('window.testPhoneLink'), 'tel:+1-111-111-1111');
       assert.equal(await evaluate("document.querySelector('[role=dialog]') === null"), true);
-      assert.equal(await evaluate("document.querySelector('.fixed.inset-x-0.top-0 a').getAttribute('href')"), 'tel:+1-888-348-7083');
+      assert.equal(await evaluate("document.querySelector('.fixed.inset-x-0.top-0 a').getAttribute('href')"), 'tel:+1-111-111-1111');
       for (const [path, name] of [['/airlines/alaska-airlines','Alaska Airlines'], ['/airlines/abcd','Abcd'], ['/airlines/delta-air-lines','Delta Air Lines']]) {
         await navigate(path);
         for (let attempt = 0; attempt < 2; attempt++) {
@@ -155,7 +155,7 @@ test("call telephone link, destination search, and airline routes in desktop and
           assert.ok(await evaluate(`document.querySelector('h1').innerText.includes(${JSON.stringify(name)})`));
           assert.equal(await evaluate("document.querySelectorAll('link[rel=canonical]').length"), 1);
           assert.equal(await evaluate("document.querySelectorAll('meta[name=description]').length"), 1);
-          assert.equal(await evaluate("document.querySelector('link[rel=canonical]').href"), 'https://flightdealsnow.com'+path);
+          assert.equal(await evaluate("document.querySelector('link[rel=canonical]').href"), 'https://FlyNexa.com'+path);
           if (!attempt) { await reload(); await waitFor("!!document.querySelector('#flight-search')"); }
         }
       }

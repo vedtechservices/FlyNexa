@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react"
 
-const PHONE_NUMBER = "+1-888-348-7083"
-const DISPLAY_PHONE = "+1-888-348-7083"
+const PHONE_NUMBER = "+1-111-111-1111"
+const DISPLAY_PHONE = "+1-111-111-1111"
 
 const deals = [
   {

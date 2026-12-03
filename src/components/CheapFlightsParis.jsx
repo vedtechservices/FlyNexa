@@ -40,9 +40,9 @@ const faqs = [
       "Yes. Comparing both airports can give you additional flight choices. Also consider transportation from the airport to your accommodation before selecting your itinerary.",
   },
   {
-    question: "Why search for Paris flights with FlightDealsNow?",
+    question: "Why search for Paris flights with FlyNexa?",
     answer:
-      "FlightDealsNow provides a convenient way to explore available flight options and compare itineraries based on your travel dates, preferences, and budget.",
+      "FlyNexa provides a convenient way to explore available flight options and compare itineraries based on your travel dates, preferences, and budget.",
   },
 ]
 
@@ -108,8 +108,8 @@ function CheapFlightsParis() {
   return (
     <main className="overflow-hidden bg-[#f7fafc] text-slate-900">
       <SEO
-        title="Cheap Flights to Paris | Flight Deals | FlightDealsNow"
-        description="Find cheap flights to Paris and explore available airfare options. Compare flight deals and request a quote with FlightDealsNow."
+        title="Cheap Flights to Paris | Flight Deals | FlyNexa"
+        description="Find cheap flights to Paris and explore available airfare options. Compare flight deals and request a quote with FlyNexa."
         path="/cheap-flights-paris"
       />
       {/* HERO */}
@@ -133,7 +133,7 @@ function CheapFlightsParis() {
 
             <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-white/10 px-4 py-2 text-sm font-bold text-cyan-200 backdrop-blur-md">
               <span className="h-2 w-2 rounded-full bg-cyan-300" />
-              FlightDealsNow · Paris
+              FlyNexa · Paris
             </div>
 
             <h1 className="mt-7 text-5xl font-black leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-7xl">
@@ -223,7 +223,7 @@ function CheapFlightsParis() {
             </p>
 
             <p className="mt-5 text-lg leading-8 text-slate-600">
-              FlightDealsNow helps you explore available flights to Paris and
+              FlyNexa helps you explore available flights to Paris and
               compare options based on your travel dates, schedule, and budget.
               You can look at one-way and round-trip itineraries and select an
               option that works for your plans.
@@ -359,7 +359,7 @@ function CheapFlightsParis() {
             </p>
 
             <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-300">
-              FlightDealsNow gives you a convenient way to explore available
+              FlyNexa gives you a convenient way to explore available
               flights and compare different options for your Paris trip.
             </p>
 

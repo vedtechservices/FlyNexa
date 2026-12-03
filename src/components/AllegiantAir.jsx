@@ -87,7 +87,7 @@ const faqs = [
     {
         question: "Is this the official Allegiant Air website?",
         answer:
-            "No. FlightDealsNow is an independent travel website. This page is provided to help travelers start a flight search and quote request."
+            "No. FlyNexa is an independent travel website. This page is provided to help travelers start a flight search and quote request."
     },
 ];
 
@@ -118,7 +118,7 @@ export default function AllegiantAir() {
                             <p className="mt-6 max-w-xl text-lg leading-8 text-slate-300">
                                 Search your preferred cities, choose your travel dates,
                                 add passenger details and start a flight quote request
-                                through FlightDealsNow.
+                                through FlyNexa.
                             </p>
 
                             <div className="mt-8 flex flex-wrap gap-3">
@@ -364,7 +364,7 @@ export default function AllegiantAir() {
                 <div className="mx-auto max-w-5xl overflow-hidden rounded-[32px] bg-[#071a33] px-8 py-14 text-center text-white shadow-2xl sm:px-12">
 
                     <span className="inline-flex rounded-full bg-cyan-300/10 px-4 py-2 text-sm font-semibold text-cyan-300">
-                        FlightDealsNow
+                        FlyNexa
                     </span>
 
                     <h2 className="mt-5 text-3xl font-bold sm:text-4xl">
@@ -390,7 +390,7 @@ export default function AllegiantAir() {
             <section className="border-t border-slate-200 bg-white px-6 py-8">
                 <div className="mx-auto max-w-5xl text-center">
                     <p className="text-xs leading-6 text-slate-500">
-                        FlightDealsNow is an independent travel website and is not
+                        FlyNexa is an independent travel website and is not
                         the official website of Allegiant Air. Airline names and
                         references are used for informational and search purposes.
                     </p>

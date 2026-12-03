@@ -11,15 +11,15 @@ export default function DynamicAirline() {
   return (
     <div className="bg-[#f7fafc] text-slate-900">
       <SEO
-        title={`${name} Flight Planning | FlightDealsNow`}
-        description={`Planning travel with ${name}? Prepare your travel details and request a quote from FlightDealsNow. Airline service, availability, and fares require confirmation.`}
+        title={`${name} Flight Planning | FlyNexa`}
+        description={`Planning travel with ${name}? Prepare your travel details and request a quote from FlyNexa. Airline service, availability, and fares require confirmation.`}
         path={path}
       />
       <section className="relative overflow-hidden bg-[#071a33]">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(103,232,249,.18),transparent_30%)]" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-24 lg:grid-cols-[.95fr_1.05fr] lg:px-8 lg:py-32">
           <div className="max-w-3xl">
-            <p className="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-cyan-200">Flight planning with FlightDealsNow</p>
+            <p className="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-cyan-200">Flight planning with FlyNexa</p>
             <h1 className="text-4xl font-black leading-tight text-white sm:text-5xl lg:text-7xl">{name}<span className="block text-cyan-300">Flight Planning</span></h1>
             <p className="mt-6 text-base leading-7 text-slate-300 sm:text-lg">Planning a trip with {name}? Share your departure location, destination, dates, and passenger preferences to request a quote.</p>
             <p className="mt-4 text-sm leading-7 text-slate-300">This planning page does not confirm airline service, routes, fares, or availability. Current options must be checked for your itinerary.</p>

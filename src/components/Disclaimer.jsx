@@ -3,8 +3,8 @@ import SEO from "./SEO";
 
 
 
-const PHONE_NUMBER = "+1-888-348-7083"
-const DISPLAY_PHONE = "+1-888-348-7083"
+const PHONE_NUMBER = "+1-111-111-1111"
+const DISPLAY_PHONE = "+1-111-111-1111"
 
 const Section = ({ number, title, children }) => (
 
@@ -45,7 +45,7 @@ function Disclaimer() {
 
         <div className="relative mx-auto max-w-5xl px-5 text-center sm:px-6">
           <span className="mb-4 inline-block rounded-full bg-blue-500/20 px-4 py-2 text-sm font-semibold text-blue-300">
-            FlightDealsNow
+            FlyNexa
           </span>
 
           <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
@@ -59,7 +59,7 @@ function Disclaimer() {
           </p>
 
           <p className="mt-5 text-sm font-medium text-slate-400">
-            Operated by Flightdealsnow.com
+            Operated by FlyNexa.com
           </p>
         </div>
       </section>
@@ -71,13 +71,13 @@ function Disclaimer() {
           {/* Introduction */}
           <div className="mb-10 border-b border-slate-200 pb-8">
             <p className="text-[15px] leading-7 text-slate-600 sm:text-base">
-              FlightDealsNow is operated by Flightdealsnow.com and provides
+              FlyNexa is operated by FlyNexa.com and provides
               travel-related information, flight search assistance, booking
               support, and related services to customers.
             </p>
 
             <p className="mt-4 text-[15px] leading-7 text-slate-600 sm:text-base">
-              The information and services available through FlightDealsNow are
+              The information and services available through FlyNexa are
               provided to help customers explore and arrange travel options.
               While we make reasonable efforts to provide useful and accurate
               information, travel prices, schedules, availability, policies,
@@ -88,7 +88,7 @@ function Disclaimer() {
 
           <Section number="1" title="Travel Service Provider">
             <p>
-              FlightDealsNow is an independent travel service provider and is
+              FlyNexa is an independent travel service provider and is
               not an airline, airport, or government agency.
             </p>
 
@@ -109,7 +109,7 @@ function Disclaimer() {
           <Section number="2" title="Flight Information">
             <p>
               We make reasonable efforts to ensure that information displayed
-              or communicated through FlightDealsNow is accurate and useful.
+              or communicated through FlyNexa is accurate and useful.
               However, flight schedules, fares, availability, routes, baggage
               allowances, restrictions, taxes, and other travel information
               may change without notice.
@@ -145,7 +145,7 @@ function Disclaimer() {
             </p>
 
             <p>
-              FlightDealsNow does not guarantee the availability of any
+              FlyNexa does not guarantee the availability of any
               particular fare or flight until the applicable booking has been
               successfully confirmed.
             </p>
@@ -175,14 +175,14 @@ function Disclaimer() {
             </p>
 
             <p>
-              FlightDealsNow cannot override an airline's fare rules or
+              FlyNexa cannot override an airline's fare rules or
               guarantee that an airline will approve a particular request.
             </p>
           </Section>
 
           <Section number="5" title="Third-Party Services">
             <p>
-              FlightDealsNow may work with or provide access to independent
+              FlyNexa may work with or provide access to independent
               airlines, travel suppliers, reservation systems, payment
               providers, technology providers, and other third parties.
             </p>
@@ -193,7 +193,7 @@ function Disclaimer() {
             </p>
 
             <p>
-              Flightdealsnow.com does not control the operations, policies,
+              FlyNexa.com does not control the operations, policies,
               availability, or decisions of independent third-party providers
               and is not responsible for changes made by them that are outside
               our reasonable control.
@@ -219,7 +219,7 @@ function Disclaimer() {
             </p>
 
             <p>
-              FlightDealsNow does not guarantee that a traveler will be
+              FlyNexa does not guarantee that a traveler will be
               permitted to enter, leave, or transit through a particular
               country or destination.
             </p>
@@ -245,7 +245,7 @@ function Disclaimer() {
             </p>
 
             <p>
-              FlightDealsNow may assist customers in reviewing available
+              FlyNexa may assist customers in reviewing available
               options when appropriate, but the airline or relevant travel
               supplier generally determines the remedies, rebooking options,
               credits, or refunds available under its policies.
@@ -266,7 +266,7 @@ function Disclaimer() {
             </p>
 
             <p>
-              FlightDealsNow is not responsible for problems caused by
+              FlyNexa is not responsible for problems caused by
               incorrect, incomplete, outdated, or misleading information
               provided by a customer.
             </p>
@@ -280,7 +280,7 @@ function Disclaimer() {
           <Section number="9" title="Website Content">
             <p>
               Although we make reasonable efforts to maintain accurate
-              information, FlightDealsNow is provided on an “as available”
+              information, FlyNexa is provided on an “as available”
               basis.
             </p>
 
@@ -297,13 +297,13 @@ function Disclaimer() {
 
           <Section number="10" title="External Links">
             <p>
-              FlightDealsNow may contain links or references to third-party
+              FlyNexa may contain links or references to third-party
               websites, applications, or services.
             </p>
 
             <p>
               These external websites are not operated or controlled by
-              Flightdealsnow.com. We are not responsible for the content,
+              FlyNexa.com. We are not responsible for the content,
               availability, security, accuracy, privacy practices, or policies
               of third-party websites.
             </p>
@@ -316,8 +316,8 @@ function Disclaimer() {
 
           <Section number="11" title="Limitation of Responsibility">
             <p>
-              To the extent permitted by applicable law, Flightdealsnow.com and
-              FlightDealsNow are not responsible for losses, costs, delays,
+              To the extent permitted by applicable law, FlyNexa.com and
+              FlyNexa are not responsible for losses, costs, delays,
               disruptions, or other consequences resulting from circumstances
               outside our reasonable control, including airline cancellations,
               delays, schedule changes, weather conditions, airport closures,
@@ -336,7 +336,7 @@ function Disclaimer() {
             <p>
               The availability of travel information, a flight search result,
               fare, booking option, or travel recommendation through
-              FlightDealsNow does not guarantee a particular travel experience
+              FlyNexa does not guarantee a particular travel experience
               or outcome.
             </p>
 
@@ -350,13 +350,13 @@ function Disclaimer() {
 
           <Section number="13" title="Changes To This Disclaimer">
             <p>
-              Flightdealsnow.com may update this Disclaimer when necessary to
+              FlyNexa.com may update this Disclaimer when necessary to
               reflect changes to our website, services, business practices, or
               applicable requirements.
             </p>
 
             <p>
-              Any revised version will be made available on FlightDealsNow. We
+              Any revised version will be made available on FlyNexa. We
               encourage visitors to review this page periodically.
             </p>
           </Section>
@@ -364,7 +364,7 @@ function Disclaimer() {
           <Section number="14" title="Contact Us">
             <p>
               If you have questions regarding this Disclaimer or the
-              information provided through FlightDealsNow, you can contact us
+              information provided through FlyNexa, you can contact us
               at:
             </p>
 
@@ -378,10 +378,10 @@ function Disclaimer() {
                 <p>
                   <strong className="text-slate-900">Email:</strong>{" "}
                   <a
-                    href="mailto:support@flightdealsnow.com"
+                    href="mailto:support@FlyNexa.com"
                     className="font-medium text-blue-600 hover:underline"
                   >
-                    support@flightdealsnow.com
+                    support@FlyNexa.com
                   </a>
                 </p>
 
@@ -398,7 +398,7 @@ function Disclaimer() {
             </div>
 
             <p className="mt-6">
-              By using FlightDealsNow, you acknowledge that travel arrangements
+              By using FlyNexa, you acknowledge that travel arrangements
               are subject to the policies, terms, availability, and
               operational decisions of the applicable airlines and other
               travel suppliers.
@@ -412,7 +412,7 @@ function Disclaimer() {
             </h3>
 
             <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-slate-300">
-              Talk with an FlightDealsNow travel expert for assistance with your
+              Talk with an FlyNexa travel expert for assistance with your
               trip.
             </p>
 

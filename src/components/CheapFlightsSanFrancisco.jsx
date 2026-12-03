@@ -41,9 +41,9 @@ const faqs = [
             "Last-minute flights may be available depending on airline schedules, remaining seats, travel dates, and demand. Fares and availability can change quickly.",
     },
     {
-        question: "Why use FlightDealsNow to search for San Francisco flights?",
+        question: "Why use FlyNexa to search for San Francisco flights?",
         answer:
-            "FlightDealsNow gives travelers a convenient way to explore available flight options and compare itineraries based on their dates, preferences, and budget.",
+            "FlyNexa gives travelers a convenient way to explore available flight options and compare itineraries based on their dates, preferences, and budget.",
     },
 ]
 
@@ -115,8 +115,8 @@ function CheapFlightsSanFrancisco() {
     return (
         <main className="overflow-hidden bg-[#f7fafc] text-slate-900">
             <SEO
-                title="Cheap Flights to San Francisco | Flight Deals | FlightDealsNow"
-                description="Find cheap flights to San Francisco and explore available airfare options. Compare flight deals and request a quote with FlightDealsNow."
+                title="Cheap Flights to San Francisco | Flight Deals | FlyNexa"
+                description="Find cheap flights to San Francisco and explore available airfare options. Compare flight deals and request a quote with FlyNexa."
                 path="/cheap-flights-san-francisco"
             />
             {/* HERO */}
@@ -140,7 +140,7 @@ function CheapFlightsSanFrancisco() {
 
                         <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-white/10 px-4 py-2 text-sm font-bold text-cyan-200 backdrop-blur-md">
                             <span className="h-2 w-2 rounded-full bg-cyan-300" />
-                            FlightDealsNow · San Francisco
+                            FlyNexa · San Francisco
                         </div>
 
                         <h1 className="mt-7 text-5xl font-black leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-7xl">
@@ -232,7 +232,7 @@ function CheapFlightsSanFrancisco() {
                         </p>
 
                         <p className="mt-5 text-lg leading-8 text-slate-600">
-                            FlightDealsNow lets you explore available flights to
+                            FlyNexa lets you explore available flights to
                             San Francisco and compare options based on your dates,
                             schedule, and budget. Check one-way and round-trip
                             itineraries and find an option that suits the way
@@ -376,7 +376,7 @@ function CheapFlightsSanFrancisco() {
                         </p>
 
                         <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-300">
-                            With FlightDealsNow, you can explore available San
+                            With FlyNexa, you can explore available San
                             Francisco flight options and compare different choices.
                         </p>
 

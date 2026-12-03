@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
-export const PHONE_NUMBER = "+1-888-348-7083";
-const DISPLAY_PHONE = "+1-888-348-7083";
+export const PHONE_NUMBER = "+1-111-111-1111";
+const DISPLAY_PHONE = "+1-111-111-1111";
 
 const SHOW_AFTER = 20000;
 const AUTO_CLOSE_AFTER = 50000;
@@ -131,7 +131,7 @@ const CallPopup = ({ openRequest = 0, triggerRef }) => {
 
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-widest text-cyan-300">
-                FlightDealsNow
+                FlyNexa
               </p>
 
               <h3 className="mt-1 text-base font-extrabold leading-5 text-white sm:text-lg">

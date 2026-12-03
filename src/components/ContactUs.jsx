@@ -3,9 +3,9 @@ import SEO from "./SEO";
 import { useNavigate } from "react-router-dom";
 
 
-const PHONE = "+1-888-348-7083"
-const DISPLAY_PHONE = "+1-888-348-7083"
-const EMAIL = "support@flightdealsnow.com"
+const PHONE = "+1-111-111-1111"
+const DISPLAY_PHONE = "+1-111-111-1111"
+const EMAIL = "support@FlyNexa.com"
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL  ;
 
 export default function ContactUs() {
@@ -86,8 +86,8 @@ export default function ContactUs() {
     return (
         <>
             <SEO
-                title="Contact FlightDealsNow | Flight Assistance & Quotes"
-                description="Contact FlightDealsNow for flight assistance, travel questions, and quote requests. Get help with your flight search and booking inquiry."
+                title="Contact FlyNexa | Flight Assistance & Quotes"
+                description="Contact FlyNexa for flight assistance, travel questions, and quote requests. Get help with your flight search and booking inquiry."
                 path="/contact-us"
             />
             <section className="overflow-hidden bg-[#f7fafc]">
@@ -350,7 +350,7 @@ export default function ContactUs() {
                                 </button>
 
                                 <p className="text-center text-xs leading-5 text-slate-400">
-                                    Your message will be sent securely to support@flightdealsnow.com.
+                                    Your message will be sent securely to support@FlyNexa.com.
                                 </p>
 
                             </form>

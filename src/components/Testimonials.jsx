@@ -15,7 +15,7 @@ const testimonials = [
   },
   {
     quote:
-      "FlightDealsNow made my travel planning much less stressful. The team was helpful and made sure I understood my options.",
+      "FlyNexa made my travel planning much less stressful. The team was helpful and made sure I understood my options.",
     name: "Jessica R.",
     location: "New York, USA",
     initials: "JR",
@@ -45,7 +45,7 @@ const Testimonials = () => {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
-            See how travelers describe their experience with FlightDealsNow.
+            See how travelers describe their experience with FlyNexa.
           </p>
         </div>
 

@@ -1,4 +1,4 @@
-const PHONE = "+1-888-348-7083"
+const PHONE = "+1-111-111-1111"
 import TrustpilotButton from "./TrustpilotButton";
 
 
@@ -17,7 +17,7 @@ export default function Footer() {
 
               <div>
                 <div className="text-lg font-extrabold text-white">
-                  FlightDealsNow
+                  FlyNexa
                 </div>
                 <div className="text-[10px] uppercase tracking-wider text-slate-500">
                   Travel Made Easier
@@ -27,7 +27,7 @@ export default function Footer() {
 
             <p className="mt-4 max-w-sm text-sm leading-6 text-slate-400">
               Explore available travel options, compare itineraries, and find
-              a trip that fits your plans with FlightDealsNow.
+              a trip that fits your plans with FlyNexa.
             </p>
           </div>
 
@@ -111,14 +111,14 @@ export default function Footer() {
                 href={`tel:${PHONE}`}
                 className="block font-semibold text-white hover:text-blue-400"
               >
-                +1-888-348-7083
+                +1-111-111-1111
               </a>
 
               <a
-                href="mailto:support@flightdealsnow.com"
+                href="mailto:support@FlyNexa.com"
                 className="block break-all hover:text-white"
               >
-                support@flightdealsnow.com
+                support@FlyNexa.com
               </a>
 
               <p className="leading-6 text-slate-400">
@@ -171,7 +171,7 @@ export default function Footer() {
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5 sm:p-6">
             <p className="text-xs font-medium leading-6 text-white/60 sm:text-sm">
               <span className="font-bold text-white/80">Disclaimer:</span>{" "}
-              FlightDealsNow.com is an independent travel agent and is not affiliated
+              FlyNexa.com is an independent travel agent and is not affiliated
               with any airline, OTA, or third-party travel provider. All fares are
               sourced from third parties and are dynamic, subject to change, and not
               guaranteed until actual booking and confirmation. Final prices and
@@ -179,14 +179,8 @@ export default function Footer() {
             </p>
           </div>
         </div>
-        {/* Trustpilot */}
-        <div className="mx-auto max-w-7xl px-5 pb-8 sm:px-6 lg:px-8">
-          <div className="flex justify-center">
-            <div className="w-full max-w-md rounded-2xl bg-white p-4 shadow-lg">
-              <TrustpilotButton />
-            </div>
-          </div>
-        </div>
+
+        
         {/* Legal Links */}
 
         <div className="mt-8 border-t border-white/10 pt-6">
@@ -222,10 +216,18 @@ export default function Footer() {
 
           <div className="mt-5 flex flex-col justify-between gap-3 text-xs text-slate-500 sm:flex-row">
             <p>
-              © {new Date().getFullYear()} FlightDealsNow. All rights reserved.
+              © {new Date().getFullYear()} FlyNexa. All rights reserved.
             </p>
 
-            {/* <p>Operated by Flightdealsnow.com</p> */}
+            {/* <p>Operated by FlyNexa.com</p> */}
+
+          </div>
+          <div className="mt-5 flex flex-col justify-between gap-3 text-xs text-slate-500 sm:flex-row">
+            <p>
+              Designed by VedTech Services.
+            </p>
+
+            {/* <p>Operated by FlyNexa.com</p> */}
 
           </div>
         </div>

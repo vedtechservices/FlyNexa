@@ -43,7 +43,7 @@ const WhyBook = () => {
         <div className="mb-14 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
             <span className="inline-flex items-center rounded-full border border-blue-100 bg-blue-50 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-blue-700">
-              The FlightDealsNow difference
+              The FlyNexa difference
             </span>
 
             <h2 className="mt-5 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">
@@ -120,7 +120,7 @@ const WhyBook = () => {
                     : "text-blue-600"
                   }`}
               >
-                <span>FlightDealsNow</span>
+                <span>FlyNexa</span>
                 <span className="transition-transform duration-300 group-hover:translate-x-2">
                   →
                 </span>
@@ -144,7 +144,7 @@ const WhyBook = () => {
               Ready to plan your next trip?
             </p>
             <p className="mt-1 text-sm text-slate-600">
-              Start with your route and let FlightDealsNow help with the next step.
+              Start with your route and let FlyNexa help with the next step.
             </p>
           </div>
 

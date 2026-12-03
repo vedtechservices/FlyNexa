@@ -78,7 +78,7 @@ export default function PopularDestinations() {
 
             <p className="mt-5 max-w-xl text-base leading-7 text-slate-300 sm:text-lg">
               Browse inspiring city escapes and discover your next route with
-              FlightDealsNow.
+              FlyNexa.
             </p>
           </div>
 

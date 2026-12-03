@@ -102,8 +102,8 @@ export default function FlightQuote() {
       <div className="mx-auto max-w-3xl px-5 py-24 text-center">
 
         <SEO
-          title="Request a Flight Quote | FlightDealsNow"
-          description="Request a flight quote from FlightDealsNow. Submit your travel details and receive available flight options and pricing information."
+          title="Request a Flight Quote | FlyNexa"
+          description="Request a flight quote from FlyNexa. Submit your travel details and receive available flight options and pricing information."
           path="/flight-quote"
         />
 
@@ -129,8 +129,8 @@ export default function FlightQuote() {
   return (
     <section className="mx-auto max-w-7xl px-5 py-12 lg:px-8">
       <SEO
-        title="Contact FlightDealsNow | Flight Assistance & Quotes"
-        description="Contact FlightDealsNow for flight assistance, travel questions, and quote requests. Get help with your flight search and booking inquiry."
+        title="Contact FlyNexa | Flight Assistance & Quotes"
+        description="Contact FlyNexa for flight assistance, travel questions, and quote requests. Get help with your flight search and booking inquiry."
         path="/contact-us"
       />
 
@@ -167,10 +167,10 @@ export default function FlightQuote() {
             </div>
 
             <a
-              href="tel:+1-888-348-7083"
+              href="tel:+1-111-111-1111"
               className="mt-10 inline-flex w-fit rounded-full bg-white px-6 py-3 text-sm font-black text-slate-950"
             >
-              ☎ Call +1-888-348-7083
+              ☎ Call +1-111-111-1111
             </a>
 
           </div>

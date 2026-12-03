@@ -1,9 +1,9 @@
 import SEO from "./SEO";
 import React from "react"
 
-const PHONE_NUMBER = "+1-888-348-7083"
-const DISPLAY_PHONE = "+1-888-348-7083"
-const EMAIL = "support@flightdealsnow.com"
+const PHONE_NUMBER = "+1-111-111-1111"
+const DISPLAY_PHONE = "+1-111-111-1111"
+const EMAIL = "support@FlyNexa.com"
 
 
 
@@ -64,7 +64,7 @@ function CookiePolicy() {
                 <div className="relative mx-auto max-w-5xl px-5 py-20 text-center sm:px-6 sm:py-24">
 
                     <span className="inline-flex rounded-full border border-cyan-300/30 bg-cyan-300/10 px-4 py-2 text-sm font-semibold text-cyan-200 backdrop-blur-md">
-                        FlightDealsNow · Privacy Center
+                        FlyNexa · Privacy Center
                     </span>
 
                     <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -72,14 +72,14 @@ function CookiePolicy() {
                     </h1>
 
                     <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
-                        Learn how FlightDealsNow uses cookies and similar
+                        Learn how FlyNexa uses cookies and similar
                         technologies to support website functionality,
                         analytics, user experience, and marketing activities.
                     </p>
 
                     <div className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 backdrop-blur-md">
                         <span className="h-2 w-2 rounded-full bg-cyan-300" />
-                        Operated by Flightdealsnow.com
+                        Operated by FlyNexa.com
                     </div>
 
                 </div>
@@ -115,7 +115,7 @@ function CookiePolicy() {
 
                             <div className="space-y-4 text-[15px] leading-7 text-slate-600 sm:text-base">
                                 <p>
-                                    At FlightDealsNow, operated by Flightdealsnow.com , we use cookies and similar technologies
+                                    At FlyNexa, operated by FlyNexa.com , we use cookies and similar technologies
                                     to help our website work efficiently,
                                     understand how visitors use our website,
                                     improve the browsing experience, and support
@@ -130,7 +130,7 @@ function CookiePolicy() {
                                 </p>
 
                                 <p>
-                                    By using FlightDealsNow, you acknowledge
+                                    By using FlyNexa, you acknowledge
                                     that cookies and similar technologies may
                                     be used as described in this policy, subject
                                     to the choices and controls available to you.
@@ -167,9 +167,9 @@ function CookiePolicy() {
                     </Section>
 
                     {/* Section 2 */}
-                    <Section number="2" title="Why FlightDealsNow Uses Cookies">
+                    <Section number="2" title="Why FlyNexa Uses Cookies">
                         <p>
-                            FlightDealsNow may use cookies and similar
+                            FlyNexa may use cookies and similar
                             technologies for purposes such as:
                         </p>
 
@@ -190,7 +190,7 @@ function CookiePolicy() {
 
                         <p>
                             The specific cookies and technologies used on
-                            FlightDealsNow may change as we update our website,
+                            FlyNexa may change as we update our website,
                             services, technology, or marketing practices.
                         </p>
                     </Section>
@@ -251,7 +251,7 @@ function CookiePolicy() {
 
                                 <p className="mt-3">
                                     Analytics cookies help us understand how
-                                    visitors use FlightDealsNow.
+                                    visitors use FlyNexa.
                                 </p>
 
                                 <p>
@@ -283,7 +283,7 @@ function CookiePolicy() {
                                 </h3>
 
                                 <p className="mt-3">
-                                    Where applicable, FlightDealsNow may use
+                                    Where applicable, FlyNexa may use
                                     cookies or similar tracking technologies
                                     to understand the effectiveness of
                                     advertising campaigns, measure interactions
@@ -314,7 +314,7 @@ function CookiePolicy() {
                     <Section number="4" title="Third-Party Cookies">
                         <p>
                             Some cookies or similar technologies used on
-                            FlightDealsNow may be placed by third-party service
+                            FlyNexa may be placed by third-party service
                             providers.
                         </p>
 
@@ -342,7 +342,7 @@ function CookiePolicy() {
                         </p>
 
                         <p>
-                            FlightDealsNow does not control the privacy
+                            FlyNexa does not control the privacy
                             practices of independent third-party providers.
                             We encourage you to review the applicable privacy
                             policies of third-party services when you interact
@@ -433,7 +433,7 @@ function CookiePolicy() {
 
                         <p>
                             Where a cookie preference or consent tool is
-                            available on FlightDealsNow, you may also be able
+                            available on FlyNexa, you may also be able
                             to manage certain categories of cookies through
                             that tool.
                         </p>
@@ -477,7 +477,7 @@ function CookiePolicy() {
                         <p>
                             Because there is not one universally adopted
                             technical standard for responding to these signals,
-                            FlightDealsNow may not respond to every
+                            FlyNexa may not respond to every
                             browser-based Do Not Track signal in the same way.
                         </p>
 
@@ -492,7 +492,7 @@ function CookiePolicy() {
                         <p>
                             Cookies may collect information about your device,
                             browser, website activity, and interactions with
-                            FlightDealsNow.
+                            FlyNexa.
                         </p>
 
                         <p>
@@ -513,18 +513,18 @@ function CookiePolicy() {
                     {/* Section 10 */}
                     <Section number="10" title="Third-Party Websites">
                         <p>
-                            FlightDealsNow may contain links to websites or
+                            FlyNexa may contain links to websites or
                             services operated by third parties.
                         </p>
 
                         <p>
-                            If you leave FlightDealsNow and visit a third-party
+                            If you leave FlyNexa and visit a third-party
                             website, that website may use its own cookies,
                             tracking technologies, and privacy practices.
                         </p>
 
                         <p>
-                            Flightdealsnow.com does not control how third-party
+                            FlyNexa.com does not control how third-party
                             websites use cookies or other technologies. We
                             recommend reviewing their privacy policies before
                             providing personal information or continuing to
@@ -555,7 +555,7 @@ function CookiePolicy() {
                     {/* Section 12 */}
                     <Section number="12" title="Children's Privacy">
                         <p>
-                            FlightDealsNow is intended for a general audience
+                            FlyNexa is intended for a general audience
                             and is not designed to knowingly collect personal
                             information from children under 13.
                         </p>
@@ -572,7 +572,7 @@ function CookiePolicy() {
                     {/* Section 13 */}
                     <Section number="13" title="Changes To This Cookie Policy">
                         <p>
-                            Flightdealsnow.com may update this Cookie Policy from
+                            FlyNexa.com may update this Cookie Policy from
                             time to time to reflect changes in our website,
                             technology, services, third-party providers,
                             advertising practices, or applicable legal
@@ -581,7 +581,7 @@ function CookiePolicy() {
 
                         <p>
                             Any updated version will be published on
-                            FlightDealsNow. We encourage visitors to review
+                            FlyNexa. We encourage visitors to review
                             this policy periodically to stay informed about
                             how cookies and similar technologies may be used.
                         </p>
@@ -592,7 +592,7 @@ function CookiePolicy() {
 
                         <p>
                             If you have questions about this Cookie Policy or
-                            how cookies are used on FlightDealsNow, please
+                            how cookies are used on FlyNexa, please
                             contact us:
                         </p>
 
@@ -663,7 +663,7 @@ function CookiePolicy() {
                         <p className="mt-6">
                             We value your privacy and aim to provide clear
                             information about the technologies used to support
-                            your experience on FlightDealsNow.
+                            your experience on FlyNexa.
                         </p>
                     </Section>
 

@@ -54,7 +54,7 @@ const TrustpilotButton = () => {
       data-token="6c6d3b1e-20cc-4500-9cb6-72d4b7a9712b"
     >
       <a
-        href="https://www.trustpilot.com/review/flightdealsnow.com"
+        href="https://www.trustpilot.com/review/FlyNexa.com"
         target="_blank"
         rel="noopener noreferrer"
       >

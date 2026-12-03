@@ -4,7 +4,7 @@ export default function AlaskaAirlines() {
     return (
         <div className="bg-[#f7fafc] text-slate-900">
             <SEO
-                title="Alaska Airlines Flights | Search & Get a Quote | FlightDealsNow"
+                title="Alaska Airlines Flights | Search & Get a Quote | FlyNexa"
                 description="Search Alaska Airlines flight options and request a personalized flight quote based on your travel details."
                 path="/airlines/alaska-airlines"
             />
@@ -32,7 +32,7 @@ export default function AlaskaAirlines() {
                         <p className="mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
                             Explore Alaska Airlines flight options and submit your travel
                             details to receive a personalized flight quote through
-                            FlightDealsNow.
+                            FlyNexa.
                         </p>
                     </div>
 
@@ -57,7 +57,7 @@ export default function AlaskaAirlines() {
                     </p>
 
                     <p className="mt-4 text-base leading-8 text-slate-600">
-                        FlightDealsNow helps travelers organize their requirements before
+                        FlyNexa helps travelers organize their requirements before
                         requesting a personalized flight quote.
                     </p>
                 </div>
@@ -168,7 +168,7 @@ export default function AlaskaAirlines() {
                             "Can I search for round-trip flights?",
                             "Can I choose my cabin class?",
                             "Can I request help with my flight?",
-                            "Is FlightDealsNow the official Alaska Airlines website?",
+                            "Is FlyNexa the official Alaska Airlines website?",
                         ].map((question, index) => (
                             <details
                                 key={index}
@@ -182,7 +182,7 @@ export default function AlaskaAirlines() {
                                 </summary>
 
                                 <p className="mt-4 border-t border-slate-100 pt-4 text-sm leading-7 text-slate-600">
-                                    FlightDealsNow provides a flight search and quote-request
+                                    FlyNexa provides a flight search and quote-request
                                     experience. Enter your travel requirements above to request
                                     assistance with your trip.
                                 </p>
@@ -206,7 +206,7 @@ export default function AlaskaAirlines() {
 
                     <p className="mx-auto mt-5 max-w-2xl leading-7 text-slate-300">
                         Enter your travel requirements and request a personalized quote
-                        through FlightDealsNow.
+                        through FlyNexa.
                     </p>
 
                     <button

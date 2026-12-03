@@ -21,9 +21,9 @@ test("destination routes render reusable content and SEO while preserving existi
             assert.equal(destination.name, name);
             assert.equal(matchRoutes(routes, path).at(-1).route.path, slug === "new-york-city" ? path : "/:destinationPath");
             const html = renderToStaticMarkup(React.createElement(HelmetProvider, {}, React.createElement(MemoryRouter, {}, React.createElement(Page, { destination }))));
-            assert.ok(html.includes(`<title>Cheap Flights to ${name} | Flight Deals | FlightDealsNow</title>`));
+            assert.ok(html.includes(`<title>Cheap Flights to ${name} | Flight Deals | FlyNexa</title>`));
             assert.ok(html.includes(`Planning travel to ${name}?`));
-            assert.ok(html.includes(`href="https://flightdealsnow.com${path}"`));
+            assert.ok(html.includes(`href="https://FlyNexa.com${path}"`));
             assert.match(html, new RegExp(`<h1[^>]*>Cheap Flights to.*${name}.*</h1>`));
             assert.ok(html.includes('href="#flight-search"'));
             assert.ok(html.includes('href="#destination-guide"'));
@@ -52,8 +52,8 @@ test("destination routes render reusable content and SEO while preserving existi
             const path = '/airlines/' + slug;
             assert.equal(matchRoutes(routes, path).at(-1).route.path, "/airlines/:airlineSlug");
             const html = renderToStaticMarkup(React.createElement(HelmetProvider, {}, React.createElement(MemoryRouter, { initialEntries: [path] }, React.createElement(Routes, {}, React.createElement(Route, { path: "/airlines/:airlineSlug", element: React.createElement(Airline) })))));
-            assert.ok(html.includes('<title>' + name + ' Flight Planning | FlightDealsNow</title>'));
-            assert.ok(html.includes('href="https://flightdealsnow.com' + path + '"'));
+            assert.ok(html.includes('<title>' + name + ' Flight Planning | FlyNexa</title>'));
+            assert.ok(html.includes('href="https://FlyNexa.com' + path + '"'));
             assert.ok(html.includes('id="flight-search"'));
             assert.ok(html.includes('require confirmation'));
         }
@@ -67,7 +67,7 @@ test("destination routes render reusable content and SEO while preserving existi
         });
         const originalPage = renderToStaticMarkup(React.createElement(HelmetProvider, {}, React.createElement(MemoryRouter, {}, React.createElement(Page))));
         assert.ok(originalPage.includes("Times Square"));
-        assert.ok(originalPage.includes("https://flightdealsnow.com/cheap-flights-to-new-york-city"));
+        assert.ok(originalPage.includes("https://FlyNexa.com/cheap-flights-to-new-york-city"));
         for (const path of ["/cheap-flights-to-patna/", "/cheap-flights-to-dubai?travel=round-trip", "/cheap-flights-to-abcd#destination-guide"]) {
             assert.equal(matchRoutes(routes, path).at(-1).route.path, "/:destinationPath");
         }

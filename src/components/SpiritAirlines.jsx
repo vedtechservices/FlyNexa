@@ -90,9 +90,9 @@ const faqs = [
             "Yes. You can select your preferred cabin class before submitting your flight search.",
     },
     {
-        question: "Is FlightDealsNow the official Spirit Airlines website?",
+        question: "Is FlyNexa the official Spirit Airlines website?",
         answer:
-            "No. FlightDealsNow is an independent travel website providing flight search and quote-request services. It is not the official website of Spirit Airlines.",
+            "No. FlyNexa is an independent travel website providing flight search and quote-request services. It is not the official website of Spirit Airlines.",
     },
 ];
 
@@ -125,7 +125,7 @@ export default function SpiritAirlines() {
 
                             <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
                                 Search Spirit Airlines flight options and share your travel
-                                requirements with FlightDealsNow to request a personalized
+                                requirements with FlyNexa to request a personalized
                                 flight quote.
                             </p>
 

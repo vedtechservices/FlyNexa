@@ -63,8 +63,8 @@ function Home() {
   return (
     <Layout>
       <SEO
-        title="Flight Deals & Cheap Flights | FlightDealsNow"
-        description="Search flight deals and compare available airfare options. Find cheap flights, explore destinations, and request a flight quote with FlightDealsNow."
+        title="Flight Deals & Cheap Flights | FlyNexa"
+        description="Search flight deals and compare available airfare options. Find cheap flights, explore destinations, and request a flight quote with FlyNexa."
         path="/"
       />
       <Hero />

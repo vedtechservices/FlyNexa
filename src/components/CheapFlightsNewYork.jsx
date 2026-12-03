@@ -41,9 +41,9 @@ const newYorkFaqs = [
             "Last-minute flights can be available, but options and prices depend heavily on current availability and demand. If you're booking close to departure, compare the available itineraries carefully.",
     },
     {
-        question: "Why use FlightDealsNow when planning a New York trip?",
+        question: "Why use FlyNexa when planning a New York trip?",
         answer:
-            "FlightDealsNow gives you a convenient way to explore available flight options and compare itineraries according to your travel dates and preferences, helping you make a more informed booking decision.",
+            "FlyNexa gives you a convenient way to explore available flight options and compare itineraries according to your travel dates and preferences, helping you make a more informed booking decision.",
     },
 ]
 
@@ -118,8 +118,8 @@ function CheapFlightsNewYork({ destination = destinationFromPath("cheap-flights-
     return (
         <main className="overflow-hidden bg-[#f7fafc] text-slate-900">
             <SEO
-                title={`Cheap Flights to ${name} | Flight Deals | FlightDealsNow`}
-                description={`Planning travel to ${name}? Review flight planning tips and request a quote with FlightDealsNow. Flight options and fares require confirmation for your travel dates.`}
+                title={`Cheap Flights to ${name} | Flight Deals | FlyNexa`}
+                description={`Planning travel to ${name}? Review flight planning tips and request a quote with FlyNexa. Flight options and fares require confirmation for your travel dates.`}
                 path={path}
             />
 
@@ -143,7 +143,7 @@ function CheapFlightsNewYork({ destination = destinationFromPath("cheap-flights-
                     <div className="max-w-4xl">
 
                         <div className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-white/10 px-4 py-2 text-sm font-bold text-cyan-200 backdrop-blur-md">
-                            <span className="h-2 w-2 rounded-full bg-cyan-300" />{isNewYork ? "FlightDealsNow · New York" : `FlightDealsNow · ${name}`}</div>
+                            <span className="h-2 w-2 rounded-full bg-cyan-300" />{isNewYork ? "FlyNexa · New York" : `FlyNexa · ${name}`}</div>
 
                         <h1 className="mt-7 text-5xl font-black leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-7xl">
                             Cheap Flights to
@@ -199,7 +199,7 @@ function CheapFlightsNewYork({ destination = destinationFromPath("cheap-flights-
 
                         <p className="mt-6 text-lg leading-8 text-slate-600">{isNewYork ? "New York City has a way of making you want to see it for yourself. Maybe you've always wanted to stand in Times Square at night, walk through Central Park, catch a Broadway show, or simply spend a few days exploring the city without a strict plan." : `Planning a visit to ${name}? Start by choosing your travel dates, accommodation, and the activities you want to research.`}</p>
 
-                        <p className="mt-5 text-lg leading-8 text-slate-600">{isNewYork ? "FlightDealsNow helps you explore available flights to New York City and compare different options before you book. You can look at one-way and round-trip flights, check different schedules, and choose an itinerary that makes sense for your trip and budget." : `Send FlightDealsNow your travel details to request a quote for ${name}. Include your departure location, dates, and preferences so current options can be checked.`}</p>
+                        <p className="mt-5 text-lg leading-8 text-slate-600">{isNewYork ? "FlyNexa helps you explore available flights to New York City and compare different options before you book. You can look at one-way and round-trip flights, check different schedules, and choose an itinerary that makes sense for your trip and budget." : `Send FlyNexa your travel details to request a quote for ${name}. Include your departure location, dates, and preferences so current options can be checked.`}</p>
 
                         <p className="mt-5 text-base leading-8 text-slate-600">{isNewYork ? "And once you land, there's plenty waiting for you. New York isn't just about the famous landmarks. It's also the neighborhood coffee shop, a great slice of pizza, the Manhattan skyline, and discovering a street you didn't expect to love." : `Research ${name} using reliable local travel information before deciding what to include in your itinerary.`}</p>
 
@@ -586,7 +586,7 @@ function CheapFlightsNewYork({ destination = destinationFromPath("cheap-flights-
 
                     <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-300">{isNewYork ? "Maybe you're heading to New York for the first time. Maybe you've been before and already have a favorite neighborhood, restaurant, or view. Either way, there's always something new to discover." : `Whether this is your first visit or a return trip, prepare your travel details for ${name} before requesting a quote.`}</p>
 
-                    <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-slate-300">{isNewYork ? "When you're ready to start planning, explore available flights to New York City with FlightDealsNow. Compare your options and find an itinerary that works for your trip." : `When you are ready to plan travel to ${name}, share your dates and preferences with FlightDealsNow. Current flight options and fares need to be checked.`}</p>
+                    <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-slate-300">{isNewYork ? "When you're ready to start planning, explore available flights to New York City with FlyNexa. Compare your options and find an itinerary that works for your trip." : `When you are ready to plan travel to ${name}, share your dates and preferences with FlyNexa. Current flight options and fares need to be checked.`}</p>
 
                     <p className="mt-7 text-xl font-black text-cyan-300">{isNewYork ? "The city is waiting. Where will you go first?" : `Ready to plan your trip to ${name}?`}</p>
 
